@@ -11,7 +11,7 @@
 
 ## 🚀 Projects
 
-- [Mullion](https://mullion-runtime.vercel.app)
+- [Mullion]((https://mullion-mllc.vercel.app/))
 - [Tic Tac Pro](https://apps.apple.com/us/app/tic-tac-pro/id6755810923)
 
 ---
